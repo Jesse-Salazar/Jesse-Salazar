@@ -1,14 +1,25 @@
-## Greetings visitors! 👽 🖖
+# Hi, I’m Jesse Salazar 👋
 
-### I'm Jesse Salazar aka ***'@WebDevJesse'***
+I’m a web developer and former radio DJ. These days I build web projects and automate parts of audio production.
 
-- 🥾 I’m a bootcamp grad **<ins>fully versed in everything full stack</ins>**
-- 😜 JK of course... I'm a bootcamp grad after all!
-- 🧠 I do know a little about a few things and am **constantly** learning new tech stuff to brag about
-- 📠 Fun fax: In a past life, I made people laugh (and sometimes cry) on the radio as a dj
-- 👯 I’m looking to network with industry folk and professionals willing to mentor
-- 🛒 Peruse the aisles of my Github store but please keep in mind some products have been on the shelf since the store opened
+## Selected projects
 
-### 🤝 Let's Connect!&nbsp;&nbsp;[<img align="center" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+### 🎙️ Voice-Otto
 
-[linkedin]: https://www.linkedin.com/in/webdevjesse
+A voiceover workflow that tracks Voice123 opportunities and uses ElevenLabs to generate draft audio for human review before submission.
+
+[View the Voice-Otto code](https://github.com/Jesse-Salazar/voice-Otto)
+
+### 🎧 Byte Marks · Private repo
+
+An AI-generated tech news podcast that turns newsletter stories into a two-host conversation. I built the Python pipeline that gathers stories, generates the script and audio, and publishes the episode to an RSS feed.
+
+### 💻 Personal portfolio
+
+A one-page site built with HTML, Tailwind CSS, and JavaScript that brings together my résumé, projects, and a contact form.
+
+[View the portfolio code](https://github.com/Jesse-Salazar/Jesse-Salazar-Portfolio)
+
+## Let’s connect
+
+[<img alt="Find me on LinkedIn" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://www.linkedin.com/in/webdevjesse)
